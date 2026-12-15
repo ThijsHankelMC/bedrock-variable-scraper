@@ -1,13 +1,13 @@
 {
-  "version": "1.26.60.5",
-  "ref": "v1.26.60.5",
-  "generatedAt": "2026-10-29T00:07:33.005Z",
-  "identifierCount": 624,
-  "totalOccurrences": 6346,
+  "version": "1.26.70.3",
+  "ref": "v1.26.70.3",
+  "generatedAt": "2026-12-15T00:07:26.017Z",
+  "identifierCount": 637,
+  "totalOccurrences": 6623,
   "counts": {
-    "variable": 601,
+    "variable": 604,
     "context": 5,
-    "temp": 18
+    "temp": 28
   },
   "identifiers": [
     {
@@ -252,11 +252,12 @@
       "name": "context.owning_entity",
       "kind": "context",
       "member": "owning_entity",
-      "totalCount": 6,
-      "shorthandCount": 6,
-      "fileCount": 2,
+      "totalCount": 7,
+      "shorthandCount": 7,
+      "fileCount": 3,
       "entities": [
-        "spear"
+        "spear",
+        "trident"
       ],
       "files": [
         {
@@ -265,6 +266,14 @@
           "count": 2,
           "lines": [
             31
+          ]
+        },
+        {
+          "path": "resource_pack/animation_controllers/trident.animation_controllers.json",
+          "entity": "trident",
+          "count": 1,
+          "lines": [
+            30
           ]
         },
         {
@@ -295,8 +304,247 @@
           "entity": "player_firstperson",
           "count": 2,
           "lines": [
-            182,
-            193
+            183,
+            194
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_duration_ratio",
+      "kind": "temp",
+      "member": "melee_spear_attack_duration_ratio",
+      "totalCount": 4,
+      "shorthandCount": 4,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 4,
+          "lines": [
+            77,
+            78,
+            79,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_raise_end",
+      "kind": "temp",
+      "member": "melee_spear_attack_raise_end",
+      "totalCount": 3,
+      "shorthandCount": 3,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            78,
+            81,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_raise_progress",
+      "kind": "temp",
+      "member": "melee_spear_attack_raise_progress",
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            81,
+            84
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_raise_scale",
+      "kind": "temp",
+      "member": "melee_spear_attack_raise_scale",
+      "totalCount": 8,
+      "shorthandCount": 8,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 8,
+          "lines": [
+            84,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_recover_progress",
+      "kind": "temp",
+      "member": "melee_spear_attack_recover_progress",
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            83,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_recover_scale",
+      "kind": "temp",
+      "member": "melee_spear_attack_recover_scale",
+      "totalCount": 8,
+      "shorthandCount": 8,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 8,
+          "lines": [
+            86,
+            88,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_recover_start",
+      "kind": "temp",
+      "member": "melee_spear_attack_recover_start",
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            80,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_thrust_end",
+      "kind": "temp",
+      "member": "melee_spear_attack_thrust_end",
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            79,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_thrust_progress",
+      "kind": "temp",
+      "member": "melee_spear_attack_thrust_progress",
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            82,
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "name": "temp.melee_spear_attack_thrust_scale",
+      "kind": "temp",
+      "member": "melee_spear_attack_thrust_scale",
+      "totalCount": 6,
+      "shorthandCount": 6,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 6,
+          "lines": [
+            85,
+            87,
+            89,
+            93,
+            94,
+            95
           ]
         }
       ]
@@ -305,17 +553,29 @@
       "name": "temp.melee_spear_use_finish_lower_tick",
       "kind": "temp",
       "member": "melee_spear_use_finish_lower_tick",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 21,
+      "shorthandCount": 21,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            41,
+            42,
+            50
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -334,6 +594,16 @@
             40,
             41,
             49
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            51,
+            52,
+            60
           ]
         },
         {
@@ -372,17 +642,29 @@
       "name": "temp.melee_spear_use_finish_raise_back_tick",
       "kind": "temp",
       "member": "melee_spear_use_finish_raise_back_tick",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 21,
+      "shorthandCount": 21,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            43,
+            44,
+            51
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -401,6 +683,16 @@
             42,
             43,
             50
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            53,
+            54,
+            61
           ]
         },
         {
@@ -439,17 +731,31 @@
       "name": "temp.melee_spear_use_finish_raise_tick",
       "kind": "temp",
       "member": "melee_spear_use_finish_raise_tick",
-      "totalCount": 25,
-      "shorthandCount": 25,
-      "fileCount": 5,
+      "totalCount": 35,
+      "shorthandCount": 35,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 5,
+          "lines": [
+            38,
+            39,
+            41,
+            43,
+            45
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -472,6 +778,18 @@
             40,
             42,
             44
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 5,
+          "lines": [
+            48,
+            49,
+            51,
+            53,
+            55
           ]
         },
         {
@@ -516,17 +834,29 @@
       "name": "temp.melee_spear_use_finish_sway_tick",
       "kind": "temp",
       "member": "melee_spear_use_finish_sway_tick",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 21,
+      "shorthandCount": 21,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            39,
+            40,
+            49
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -545,6 +875,16 @@
             38,
             39,
             48
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            49,
+            50,
+            59
           ]
         },
         {
@@ -583,17 +923,28 @@
       "name": "temp.melee_spear_use_lower_progress",
       "kind": "temp",
       "member": "melee_spear_use_lower_progress",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 16,
+      "shorthandCount": 16,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            50,
+            55
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -610,6 +961,17 @@
           "lines": [
             49,
             54
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 4,
+          "lines": [
+            60,
+            68,
+            69,
+            71
           ]
         },
         {
@@ -645,17 +1007,30 @@
       "name": "temp.melee_spear_use_raise_back_progress",
       "kind": "temp",
       "member": "melee_spear_use_raise_back_progress",
-      "totalCount": 20,
-      "shorthandCount": 20,
-      "fileCount": 5,
+      "totalCount": 31,
+      "shorthandCount": 31,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 4,
+          "lines": [
+            51,
+            52,
+            55,
+            59
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -676,6 +1051,20 @@
             51,
             54,
             58
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 7,
+          "lines": [
+            61,
+            62,
+            68,
+            69,
+            70,
+            71,
+            75
           ]
         },
         {
@@ -717,17 +1106,32 @@
       "name": "temp.melee_spear_use_raise_progress",
       "kind": "temp",
       "member": "melee_spear_use_raise_progress",
-      "totalCount": 30,
-      "shorthandCount": 30,
-      "fileCount": 5,
+      "totalCount": 45,
+      "shorthandCount": 45,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 6,
+          "lines": [
+            45,
+            46,
+            47,
+            48,
+            59,
+            60
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -752,6 +1156,22 @@
             47,
             58,
             59
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 9,
+          "lines": [
+            55,
+            56,
+            57,
+            58,
+            68,
+            69,
+            70,
+            75,
+            76
           ]
         },
         {
@@ -799,17 +1219,28 @@
       "name": "temp.melee_spear_use_raise_progress_end",
       "kind": "temp",
       "member": "melee_spear_use_raise_progress_end",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 16,
+      "shorthandCount": 16,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            48,
+            55
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -826,6 +1257,17 @@
           "lines": [
             47,
             54
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 4,
+          "lines": [
+            58,
+            65,
+            67,
+            71
           ]
         },
         {
@@ -861,17 +1303,28 @@
       "name": "temp.melee_spear_use_raise_progress_middle",
       "kind": "temp",
       "member": "melee_spear_use_raise_progress_middle",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 15,
+      "shorthandCount": 15,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            47,
+            55
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -888,6 +1341,16 @@
           "lines": [
             46,
             54
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            57,
+            66,
+            71
           ]
         },
         {
@@ -923,17 +1386,28 @@
       "name": "temp.melee_spear_use_raise_progress_start",
       "kind": "temp",
       "member": "melee_spear_use_raise_progress_start",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 17,
+      "shorthandCount": 17,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            46,
+            55
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -950,6 +1424,18 @@
           "lines": [
             45,
             54
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 5,
+          "lines": [
+            56,
+            65,
+            66,
+            67,
+            71
           ]
         },
         {
@@ -985,17 +1471,28 @@
       "name": "temp.melee_spear_use_start_lower_tick",
       "kind": "temp",
       "member": "melee_spear_use_start_lower_tick",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 14,
+      "shorthandCount": 14,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            42,
+            50
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1012,6 +1509,15 @@
           "lines": [
             41,
             49
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            52,
+            60
           ]
         },
         {
@@ -1047,17 +1553,28 @@
       "name": "temp.melee_spear_use_start_raise_back_tick",
       "kind": "temp",
       "member": "melee_spear_use_start_raise_back_tick",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 14,
+      "shorthandCount": 14,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            44,
+            51
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1074,6 +1591,15 @@
           "lines": [
             43,
             50
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            54,
+            61
           ]
         },
         {
@@ -1109,17 +1635,28 @@
       "name": "temp.melee_spear_use_start_sway_tick",
       "kind": "temp",
       "member": "melee_spear_use_start_sway_tick",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 14,
+      "shorthandCount": 14,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            40,
+            49
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1136,6 +1673,15 @@
           "lines": [
             39,
             48
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            50,
+            59
           ]
         },
         {
@@ -1171,17 +1717,29 @@
       "name": "temp.melee_spear_use_sway_intensity",
       "kind": "temp",
       "member": "melee_spear_use_sway_intensity",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 21,
+      "shorthandCount": 21,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            52,
+            53,
+            54
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1200,6 +1758,16 @@
             51,
             52,
             53
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            62,
+            63,
+            64
           ]
         },
         {
@@ -1238,17 +1806,29 @@
       "name": "temp.melee_spear_use_sway_progress",
       "kind": "temp",
       "member": "melee_spear_use_sway_progress",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 22,
+      "shorthandCount": 22,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            49,
+            52,
+            60
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1267,6 +1847,17 @@
             48,
             51,
             59
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 4,
+          "lines": [
+            59,
+            62,
+            70,
+            76
           ]
         },
         {
@@ -1305,17 +1896,28 @@
       "name": "temp.melee_spear_use_sway_scale_fast",
       "kind": "temp",
       "member": "melee_spear_use_sway_scale_fast",
-      "totalCount": 10,
-      "shorthandCount": 10,
-      "fileCount": 5,
+      "totalCount": 16,
+      "shorthandCount": 16,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            54,
+            57
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1332,6 +1934,17 @@
           "lines": [
             53,
             56
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 4,
+          "lines": [
+            64,
+            66,
+            69,
+            73
           ]
         },
         {
@@ -1367,17 +1980,29 @@
       "name": "temp.melee_spear_use_sway_scale_slow",
       "kind": "temp",
       "member": "melee_spear_use_sway_scale_slow",
-      "totalCount": 15,
-      "shorthandCount": 15,
-      "fileCount": 5,
+      "totalCount": 24,
+      "shorthandCount": 24,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            53,
+            56,
+            58
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -1396,6 +2021,19 @@
             52,
             55,
             57
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 6,
+          "lines": [
+            63,
+            65,
+            67,
+            68,
+            72,
+            74
           ]
         },
         {
@@ -2728,7 +3366,7 @@
       "kind": "variable",
       "member": "attack_body_rot_y",
       "totalCount": 4,
-      "shorthandCount": 2,
+      "shorthandCount": 3,
       "fileCount": 2,
       "entities": [
         "player"
@@ -2749,7 +3387,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            33
+            34
           ]
         }
       ]
@@ -2853,13 +3491,14 @@
       "name": "variable.attack_time",
       "kind": "variable",
       "member": "attack_time",
-      "totalCount": 192,
-      "shorthandCount": 3,
-      "fileCount": 26,
+      "totalCount": 201,
+      "shorthandCount": 8,
+      "fileCount": 27,
       "entities": [
         "bee",
         "creaking",
         "drowned",
+        "frostbite",
         "goat",
         "hoglin",
         "humanoid",
@@ -2876,6 +3515,19 @@
         "zombie"
       ],
       "files": [
+        {
+          "path": "resource_pack/animation_controllers/frostbite.animation_controllers.json",
+          "entity": "frostbite",
+          "count": 6,
+          "lines": [
+            18,
+            21,
+            36,
+            39,
+            55,
+            58
+          ]
+        },
         {
           "path": "resource_pack/animation_controllers/hoglin.animation_controllers.json",
           "entity": "hoglin",
@@ -2912,11 +3564,11 @@
           "lines": [
             51,
             67,
-            153,
-            169,
-            196,
-            316,
-            319
+            130,
+            146,
+            173,
+            291,
+            294
           ]
         },
         {
@@ -3013,12 +3665,12 @@
             34,
             35,
             36,
-            149,
             150,
-            153,
-            162,
-            204,
-            205
+            151,
+            154,
+            163,
+            205,
+            206
           ]
         },
         {
@@ -3136,11 +3788,14 @@
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
-          "count": 3,
+          "count": 6,
           "lines": [
-            33,
-            35,
-            49
+            34,
+            36,
+            81,
+            82,
+            83,
+            106
           ]
         },
         {
@@ -3780,7 +4435,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            202
+            179
           ]
         },
         {
@@ -3788,7 +4443,7 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            111
+            115
           ]
         }
       ]
@@ -3975,7 +4630,7 @@
       "kind": "variable",
       "member": "boot_layer_visible",
       "totalCount": 33,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 15,
       "entities": [
         "chainmail_boots",
@@ -4089,7 +4744,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            31
+            32
           ]
         },
         {
@@ -4404,7 +5059,7 @@
       "kind": "variable",
       "member": "chest_layer_visible",
       "totalCount": 34,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 16,
       "entities": [
         "chainmail_chestplate",
@@ -4527,7 +5182,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            32
+            33
           ]
         },
         {
@@ -5257,7 +5912,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            289
+            264
           ]
         },
         {
@@ -6965,10 +7620,11 @@
       "name": "variable.first_person_item_rotation_factor",
       "kind": "variable",
       "member": "first_person_item_rotation_factor",
-      "totalCount": 24,
-      "shorthandCount": 0,
-      "fileCount": 1,
+      "totalCount": 25,
+      "shorthandCount": 1,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -6983,33 +7639,20 @@
             15,
             16,
             17,
-            149,
             150,
-            153,
-            162,
-            204,
-            205
+            151,
+            154,
+            163,
+            205,
+            206
           ]
-        }
-      ]
-    },
-    {
-      "name": "variable.first_person_rotation_factor",
-      "kind": "variable",
-      "member": "first_person_rotation_factor",
-      "totalCount": 1,
-      "shorthandCount": 0,
-      "fileCount": 1,
-      "entities": [
-        "player"
-      ],
-      "files": [
+        },
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
           "count": 1,
           "lines": [
-            35
+            36
           ]
         }
       ]
@@ -7110,8 +7753,8 @@
       "name": "variable.fp_melee_spear_attack_attachable_rotation_z",
       "kind": "variable",
       "member": "fp_melee_spear_attack_attachable_rotation_z",
-      "totalCount": 2,
-      "shorthandCount": 1,
+      "totalCount": 3,
+      "shorthandCount": 2,
       "fileCount": 2,
       "entities": [
         "player",
@@ -7129,9 +7772,10 @@
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
-          "count": 1,
+          "count": 2,
           "lines": [
-            47
+            92,
+            104
           ]
         }
       ]
@@ -7140,10 +7784,11 @@
       "name": "variable.fp_melee_spear_attack_item_position_x",
       "kind": "variable",
       "member": "fp_melee_spear_attack_item_position_x",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7152,7 +7797,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            101
+            105
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            87
           ]
         }
       ]
@@ -7161,10 +7814,11 @@
       "name": "variable.fp_melee_spear_attack_item_position_y",
       "kind": "variable",
       "member": "fp_melee_spear_attack_item_position_y",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7173,7 +7827,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            101
+            105
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            88
           ]
         }
       ]
@@ -7182,10 +7844,11 @@
       "name": "variable.fp_melee_spear_attack_item_position_z",
       "kind": "variable",
       "member": "fp_melee_spear_attack_item_position_z",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7194,7 +7857,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            101
+            105
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            89
           ]
         }
       ]
@@ -7203,10 +7874,11 @@
       "name": "variable.fp_melee_spear_attack_item_rotation_y",
       "kind": "variable",
       "member": "fp_melee_spear_attack_item_rotation_y",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7215,7 +7887,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            102
+            106
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            90
           ]
         }
       ]
@@ -7224,10 +7904,11 @@
       "name": "variable.fp_melee_spear_attack_item_rotation_z",
       "kind": "variable",
       "member": "fp_melee_spear_attack_item_rotation_z",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7236,7 +7917,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            102
+            106
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            91
           ]
         }
       ]
@@ -7245,8 +7934,8 @@
       "name": "variable.fp_melee_spear_use_attachable_rotation_z",
       "kind": "variable",
       "member": "fp_melee_spear_use_attachable_rotation_z",
-      "totalCount": 2,
-      "shorthandCount": 1,
+      "totalCount": 3,
+      "shorthandCount": 2,
       "fileCount": 2,
       "entities": [
         "player",
@@ -7264,9 +7953,10 @@
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
-          "count": 1,
+          "count": 2,
           "lines": [
-            45
+            70,
+            102
           ]
         }
       ]
@@ -7275,10 +7965,11 @@
       "name": "variable.fp_melee_spear_use_item_position_x",
       "kind": "variable",
       "member": "fp_melee_spear_use_item_position_x",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7287,7 +7978,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            91
+            95
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            65
           ]
         }
       ]
@@ -7296,10 +7995,11 @@
       "name": "variable.fp_melee_spear_use_item_position_y",
       "kind": "variable",
       "member": "fp_melee_spear_use_item_position_y",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7308,7 +8008,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            91
+            95
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            66
           ]
         }
       ]
@@ -7317,10 +8025,11 @@
       "name": "variable.fp_melee_spear_use_item_position_z",
       "kind": "variable",
       "member": "fp_melee_spear_use_item_position_z",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7329,7 +8038,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            91
+            95
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            67
           ]
         }
       ]
@@ -7338,10 +8055,11 @@
       "name": "variable.fp_melee_spear_use_item_rotation_y",
       "kind": "variable",
       "member": "fp_melee_spear_use_item_rotation_y",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7350,7 +8068,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            92
+            96
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            68
           ]
         }
       ]
@@ -7359,10 +8085,11 @@
       "name": "variable.fp_melee_spear_use_item_rotation_z",
       "kind": "variable",
       "member": "fp_melee_spear_use_item_rotation_z",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
+        "player",
         "player_firstperson"
       ],
       "files": [
@@ -7371,7 +8098,15 @@
           "entity": "player_firstperson",
           "count": 1,
           "lines": [
-            92
+            96
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            69
           ]
         }
       ]
@@ -7454,13 +8189,14 @@
       "name": "variable.gliding_speed_value",
       "kind": "variable",
       "member": "gliding_speed_value",
-      "totalCount": 32,
-      "shorthandCount": 4,
-      "fileCount": 32,
+      "totalCount": 33,
+      "shorthandCount": 6,
+      "fileCount": 33,
       "entities": [
         "bogged",
         "drowned",
         "enderman",
+        "frostbite",
         "goat",
         "hoglin",
         "husk",
@@ -7519,6 +8255,14 @@
           "count": 1,
           "lines": [
             18
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            28
           ]
         },
         {
@@ -7598,7 +8342,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            34
+            35
           ]
         },
         {
@@ -8044,7 +8788,7 @@
       "kind": "variable",
       "member": "hand_bob",
       "totalCount": 8,
-      "shorthandCount": 0,
+      "shorthandCount": 4,
       "fileCount": 2,
       "entities": [
         "player",
@@ -8056,8 +8800,8 @@
           "entity": "player_firstperson",
           "count": 4,
           "lines": [
-            213,
-            216
+            214,
+            217
           ]
         },
         {
@@ -8066,7 +8810,7 @@
           "count": 4,
           "lines": [
             26,
-            36
+            37
           ]
         }
       ]
@@ -9017,7 +9761,7 @@
       "kind": "variable",
       "member": "helmet_layer_visible",
       "totalCount": 20,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 16,
       "entities": [
         "chainmail_helmet",
@@ -9140,7 +9884,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            29
+            30
           ]
         },
         {
@@ -10229,7 +10973,7 @@
       "kind": "variable",
       "member": "is_blinking",
       "totalCount": 7,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 3,
       "entities": [
         "persona",
@@ -10329,14 +11073,15 @@
       "name": "variable.is_brandishing_spear",
       "kind": "variable",
       "member": "is_brandishing_spear",
-      "totalCount": 19,
-      "shorthandCount": 0,
-      "fileCount": 10,
+      "totalCount": 21,
+      "shorthandCount": 1,
+      "fileCount": 11,
       "entities": [
         "drowned",
         "humanoid",
         "player",
         "skeleton",
+        "trident",
         "zombie"
       ],
       "files": [
@@ -10363,8 +11108,16 @@
           "entity": "player",
           "count": 2,
           "lines": [
-            274,
-            310
+            249,
+            285
+          ]
+        },
+        {
+          "path": "resource_pack/animation_controllers/trident.animation_controllers.json",
+          "entity": "trident",
+          "count": 1,
+          "lines": [
+            30
           ]
         },
         {
@@ -10413,9 +11166,10 @@
         {
           "path": "resource_pack/entity/drowned.entity.json",
           "entity": "drowned",
-          "count": 1,
+          "count": 2,
           "lines": [
-            46
+            46,
+            63
           ]
         },
         {
@@ -10609,12 +11363,12 @@
           "entity": "player",
           "count": 6,
           "lines": [
-            222,
-            232,
-            235,
-            243,
-            249,
-            354
+            197,
+            207,
+            210,
+            218,
+            224,
+            329
           ]
         },
         {
@@ -10622,10 +11376,10 @@
           "entity": "player",
           "count": 4,
           "lines": [
-            130,
-            133,
-            136,
-            139
+            187,
+            190,
+            193,
+            196
           ]
         },
         {
@@ -10697,11 +11451,12 @@
       "name": "variable.is_holding_left",
       "kind": "variable",
       "member": "is_holding_left",
-      "totalCount": 7,
+      "totalCount": 13,
       "shorthandCount": 0,
-      "fileCount": 5,
+      "fileCount": 6,
       "entities": [
         "allay",
+        "frostbite",
         "humanoid",
         "player",
         "skeleton",
@@ -10715,6 +11470,19 @@
           "lines": [
             44,
             53
+          ]
+        },
+        {
+          "path": "resource_pack/animation_controllers/frostbite.animation_controllers.json",
+          "entity": "frostbite",
+          "count": 6,
+          "lines": [
+            10,
+            13,
+            28,
+            31,
+            46,
+            49
           ]
         },
         {
@@ -10757,7 +11525,7 @@
       "kind": "variable",
       "member": "is_holding_right",
       "totalCount": 10,
-      "shorthandCount": 2,
+      "shorthandCount": 3,
       "fileCount": 6,
       "entities": [
         "allay",
@@ -10837,9 +11605,9 @@
           "entity": "player",
           "count": 3,
           "lines": [
-            277,
-            286,
-            310
+            252,
+            261,
+            285
           ]
         },
         {
@@ -10868,8 +11636,8 @@
           "entity": "player_firstperson",
           "count": 4,
           "lines": [
-            162,
-            172
+            163,
+            173
           ]
         }
       ]
@@ -10997,11 +11765,11 @@
           "entity": "player",
           "count": 5,
           "lines": [
-            216,
-            229,
-            243,
-            249,
-            351
+            191,
+            204,
+            218,
+            224,
+            326
           ]
         },
         {
@@ -11168,9 +11936,9 @@
           "entity": "player",
           "count": 3,
           "lines": [
-            286,
-            310,
-            334
+            261,
+            285,
+            309
           ]
         }
       ]
@@ -11254,9 +12022,9 @@
           "entity": "player",
           "count": 3,
           "lines": [
-            286,
-            310,
-            340
+            261,
+            285,
+            315
           ]
         }
       ]
@@ -11287,7 +12055,7 @@
           "entity": "player_firstperson",
           "count": 3,
           "lines": [
-            121
+            125
           ]
         }
       ]
@@ -11336,10 +12104,10 @@
           "entity": "player_firstperson",
           "count": 6,
           "lines": [
-            135,
-            140,
-            162,
-            172
+            136,
+            141,
+            163,
+            173
           ]
         }
       ]
@@ -11414,17 +12182,34 @@
       "name": "variable.item_use_duration",
       "kind": "variable",
       "member": "item_use_duration",
-      "totalCount": 45,
-      "shorthandCount": 45,
-      "fileCount": 5,
+      "totalCount": 61,
+      "shorthandCount": 61,
+      "fileCount": 7,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
       ],
       "files": [
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 9,
+          "lines": [
+            34,
+            35,
+            45,
+            49,
+            50,
+            51,
+            53,
+            54
+          ]
+        },
         {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
@@ -11453,6 +12238,20 @@
             50,
             52,
             53
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 7,
+          "lines": [
+            42,
+            55,
+            59,
+            60,
+            61,
+            63,
+            64
           ]
         },
         {
@@ -11506,10 +12305,11 @@
       "name": "variable.item_use_normalized",
       "kind": "variable",
       "member": "item_use_normalized",
-      "totalCount": 47,
-      "shorthandCount": 5,
-      "fileCount": 12,
+      "totalCount": 49,
+      "shorthandCount": 7,
+      "fileCount": 13,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "persona",
@@ -11538,12 +12338,12 @@
             48,
             59,
             72,
-            118,
-            150,
-            161,
-            174,
-            208,
-            331
+            114,
+            127,
+            138,
+            151,
+            183,
+            306
           ]
         },
         {
@@ -11551,7 +12351,7 @@
           "entity": "player_firstperson",
           "count": 2,
           "lines": [
-            57
+            61
           ]
         },
         {
@@ -11560,6 +12360,15 @@
           "count": 3,
           "lines": [
             85
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            19,
+            35
           ]
         },
         {
@@ -11585,8 +12394,8 @@
           "entity": "player",
           "count": 2,
           "lines": [
-            38,
-            50
+            43,
+            107
           ]
         },
         {
@@ -11671,7 +12480,7 @@
       "kind": "variable",
       "member": "last_blink_time",
       "totalCount": 5,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 2,
       "entities": [
         "persona",
@@ -12031,7 +12840,7 @@
       "kind": "variable",
       "member": "leg_layer_visible",
       "totalCount": 38,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 15,
       "entities": [
         "chainmail_leggings",
@@ -12145,7 +12954,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            30
+            31
           ]
         },
         {
@@ -13154,11 +13963,52 @@
       ]
     },
     {
+      "name": "variable.mainhand_map_or_photo",
+      "kind": "variable",
+      "member": "mainhand_map_or_photo",
+      "totalCount": 7,
+      "shorthandCount": 7,
+      "fileCount": 3,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/animation_controllers/player.animation_controllers.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            111,
+            173,
+            176
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            38,
+            40
+          ]
+        },
+        {
+          "path": "resource_pack/render_controllers/player.render_controllers.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
       "name": "variable.map_angle",
       "kind": "variable",
       "member": "map_angle",
       "totalCount": 7,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 2,
       "entities": [
         "player",
@@ -13170,10 +14020,10 @@
           "entity": "player_firstperson",
           "count": 6,
           "lines": [
-            135,
-            140,
-            150,
-            154
+            136,
+            141,
+            151,
+            155
           ]
         },
         {
@@ -13181,7 +14031,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            37
+            41
           ]
         }
       ]
@@ -13203,10 +14053,10 @@
           "entity": "player",
           "count": 4,
           "lines": [
-            219,
-            235,
-            246,
-            357
+            194,
+            210,
+            221,
+            332
           ]
         },
         {
@@ -13214,9 +14064,9 @@
           "entity": "player",
           "count": 3,
           "lines": [
-            133,
-            139,
-            142
+            190,
+            196,
+            199
           ]
         },
         {
@@ -13328,10 +14178,11 @@
       "name": "variable.melee_spear_equipped",
       "kind": "variable",
       "member": "melee_spear_equipped",
-      "totalCount": 32,
-      "shorthandCount": 23,
-      "fileCount": 6,
+      "totalCount": 38,
+      "shorthandCount": 29,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
         "player",
@@ -13345,15 +14196,26 @@
           "entity": "player",
           "count": 9,
           "lines": [
-            196,
-            211,
-            292,
-            295,
-            301,
-            304,
-            316,
-            319,
-            346
+            173,
+            186,
+            267,
+            270,
+            276,
+            279,
+            291,
+            294,
+            321
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 4,
+          "lines": [
+            36,
+            37,
+            78,
+            82
           ]
         },
         {
@@ -13376,6 +14238,15 @@
             35,
             36,
             78
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            45,
+            47
           ]
         },
         {
@@ -13412,6 +14283,34 @@
             79,
             83,
             87
+          ]
+        }
+      ]
+    },
+    {
+      "name": "variable.melee_spear_java_to_bedrock_scale",
+      "kind": "variable",
+      "member": "melee_spear_java_to_bedrock_scale",
+      "totalCount": 8,
+      "shorthandCount": 8,
+      "fileCount": 1,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 8,
+          "lines": [
+            27,
+            65,
+            66,
+            67,
+            87,
+            88,
+            89,
+            95
           ]
         }
       ]
@@ -15324,6 +16223,44 @@
       ]
     },
     {
+      "name": "variable.offhand_map_or_photo",
+      "kind": "variable",
+      "member": "offhand_map_or_photo",
+      "totalCount": 4,
+      "shorthandCount": 4,
+      "fileCount": 3,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/animation_controllers/player.animation_controllers.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            114
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            39
+          ]
+        },
+        {
+          "path": "resource_pack/render_controllers/player.render_controllers.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
       "name": "variable.open_mouth",
       "kind": "variable",
       "member": "open_mouth",
@@ -15461,9 +16398,9 @@
       "name": "variable.particle_age",
       "kind": "variable",
       "member": "particle_age",
-      "totalCount": 217,
+      "totalCount": 219,
       "shorthandCount": 30,
-      "fileCount": 89,
+      "fileCount": 91,
       "entities": [
         "arrowspell",
         "balloon_gas",
@@ -15500,6 +16437,8 @@
         "falling_dust_scaffolding",
         "falling_dust_top_snow",
         "firefly_particle",
+        "freezing_ambient",
+        "freezing_emitter",
         "geyser_plume",
         "green_flame",
         "honey_drip",
@@ -15861,6 +16800,22 @@
           "count": 1,
           "lines": [
             75
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_ambient.json",
+          "entity": "freezing_ambient",
+          "count": 1,
+          "lines": [
+            76
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_emitter.json",
+          "entity": "freezing_emitter",
+          "count": 1,
+          "lines": [
+            76
           ]
         },
         {
@@ -16889,9 +17844,9 @@
       "name": "variable.particle_random_1",
       "kind": "variable",
       "member": "particle_random_1",
-      "totalCount": 343,
+      "totalCount": 345,
       "shorthandCount": 18,
-      "fileCount": 150,
+      "fileCount": 152,
       "entities": [
         "arrowspell",
         "balloon_gas",
@@ -16954,6 +17909,8 @@
         "falling_dust_top_snow",
         "fish_hook",
         "fish_pos",
+        "freezing_ambient",
+        "freezing_emitter",
         "geyser_base",
         "geyser_plume",
         "geyser_poof",
@@ -17627,6 +18584,22 @@
           "lines": [
             25,
             26
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_ambient.json",
+          "entity": "freezing_ambient",
+          "count": 1,
+          "lines": [
+            49
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_emitter.json",
+          "entity": "freezing_emitter",
+          "count": 1,
+          "lines": [
+            49
           ]
         },
         {
@@ -18444,9 +19417,9 @@
       "name": "variable.particle_random_2",
       "kind": "variable",
       "member": "particle_random_2",
-      "totalCount": 177,
+      "totalCount": 179,
       "shorthandCount": 6,
-      "fileCount": 119,
+      "fileCount": 121,
       "entities": [
         "arrowspell",
         "basic_bubble",
@@ -18498,6 +19471,8 @@
         "falling_dust_top_snow",
         "fish_hook",
         "fish_pos",
+        "freezing_ambient",
+        "freezing_emitter",
         "geyser_base",
         "geyser_plume",
         "geyser_poof",
@@ -18993,6 +19968,22 @@
           "lines": [
             25,
             26
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_ambient.json",
+          "entity": "freezing_ambient",
+          "count": 1,
+          "lines": [
+            76
+          ]
+        },
+        {
+          "path": "resource_pack/particles/freezing_emitter.json",
+          "entity": "freezing_emitter",
+          "count": 1,
+          "lines": [
+            76
           ]
         },
         {
@@ -20284,8 +21275,8 @@
           "entity": "player_firstperson",
           "count": 2,
           "lines": [
-            185,
-            196
+            186,
+            197
           ]
         }
       ]
@@ -20327,7 +21318,7 @@
       "kind": "variable",
       "member": "player_x_rotation",
       "totalCount": 1,
-      "shorthandCount": 0,
+      "shorthandCount": 1,
       "fileCount": 1,
       "entities": [
         "player"
@@ -20338,7 +21329,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            37
+            41
           ]
         }
       ]
@@ -20945,13 +21936,14 @@
       "name": "variable.riding_y_offset",
       "kind": "variable",
       "member": "riding_y_offset",
-      "totalCount": 18,
-      "shorthandCount": 4,
-      "fileCount": 18,
+      "totalCount": 19,
+      "shorthandCount": 6,
+      "fileCount": 19,
       "entities": [
         "bogged",
         "drowned",
         "evocation_illager",
+        "frostbite",
         "humanoid",
         "husk",
         "parched",
@@ -21009,6 +22001,14 @@
           ]
         },
         {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            33
+          ]
+        },
+        {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
           "count": 1,
@@ -21053,7 +22053,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            39
+            44
           ]
         },
         {
@@ -21118,11 +22118,12 @@
       "name": "variable.riding_y_offset_baby_scaling",
       "kind": "variable",
       "member": "riding_y_offset_baby_scaling",
-      "totalCount": 18,
-      "shorthandCount": 12,
-      "fileCount": 6,
+      "totalCount": 21,
+      "shorthandCount": 15,
+      "fileCount": 7,
       "entities": [
         "drowned",
+        "frostbite",
         "husk",
         "piglin",
         "zombie",
@@ -21137,6 +22138,15 @@
           "lines": [
             22,
             26
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            29,
+            33
           ]
         },
         {
@@ -21190,13 +22200,14 @@
       "name": "variable.riding_y_offset_on_vehicle_where_other_entites_can_stand",
       "kind": "variable",
       "member": "riding_y_offset_on_vehicle_where_other_entites_can_stand",
-      "totalCount": 30,
-      "shorthandCount": 8,
-      "fileCount": 15,
+      "totalCount": 32,
+      "shorthandCount": 10,
+      "fileCount": 16,
       "entities": [
         "bogged",
         "drowned",
         "evocation_illager",
+        "frostbite",
         "husk",
         "parched",
         "piglin",
@@ -21236,6 +22247,15 @@
           "lines": [
             24,
             25
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            31,
+            32
           ]
         },
         {
@@ -21352,13 +22372,14 @@
       "name": "variable.riding_y_offset_with_respect_to_player",
       "kind": "variable",
       "member": "riding_y_offset_with_respect_to_player",
-      "totalCount": 30,
-      "shorthandCount": 8,
-      "fileCount": 15,
+      "totalCount": 32,
+      "shorthandCount": 10,
+      "fileCount": 16,
       "entities": [
         "bogged",
         "drowned",
         "evocation_illager",
+        "frostbite",
         "husk",
         "parched",
         "piglin",
@@ -21398,6 +22419,15 @@
           "lines": [
             23,
             25
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            30,
+            32
           ]
         },
         {
@@ -22249,11 +23279,11 @@
           "entity": "player_firstperson",
           "count": 6,
           "lines": [
-            57,
-            135,
-            149,
-            172,
-            213
+            61,
+            136,
+            150,
+            173,
+            214
           ]
         }
       ]
@@ -22275,10 +23305,10 @@
           "count": 6,
           "lines": [
             11,
-            140,
-            153,
-            162,
-            216
+            141,
+            154,
+            163,
+            217
           ]
         }
       ]
@@ -24222,9 +25252,9 @@
           "entity": "player",
           "count": 3,
           "lines": [
-            292,
-            295,
-            298
+            267,
+            270,
+            273
           ]
         },
         {
@@ -27521,13 +28551,14 @@
       "name": "variable.tcos0",
       "kind": "variable",
       "member": "tcos0",
-      "totalCount": 58,
-      "shorthandCount": 4,
-      "fileCount": 32,
+      "totalCount": 59,
+      "shorthandCount": 6,
+      "fileCount": 33,
       "entities": [
         "bogged",
         "drowned",
         "enderman",
+        "frostbite",
         "humanoid",
         "husk",
         "parched",
@@ -27644,6 +28675,14 @@
           ]
         },
         {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            28
+          ]
+        },
+        {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
           "count": 1,
@@ -27696,7 +28735,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            34
+            35
           ]
         },
         {
@@ -28050,9 +29089,9 @@
       "name": "variable.tp_melee_spear_attack_arm_rotation_x",
       "kind": "variable",
       "member": "tp_melee_spear_attack_arm_rotation_x",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
         "player"
       ],
@@ -28064,6 +29103,14 @@
           "lines": [
             111
           ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            93
+          ]
         }
       ]
     },
@@ -28071,8 +29118,8 @@
       "name": "variable.tp_melee_spear_attack_attachable_position_z",
       "kind": "variable",
       "member": "tp_melee_spear_attack_attachable_position_z",
-      "totalCount": 2,
-      "shorthandCount": 1,
+      "totalCount": 3,
+      "shorthandCount": 2,
       "fileCount": 2,
       "entities": [
         "player",
@@ -28090,9 +29137,10 @@
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
-          "count": 1,
+          "count": 2,
           "lines": [
-            48
+            95,
+            105
           ]
         }
       ]
@@ -28101,9 +29149,9 @@
       "name": "variable.tp_melee_spear_attack_item_rotation_x",
       "kind": "variable",
       "member": "tp_melee_spear_attack_item_rotation_x",
-      "totalCount": 1,
-      "shorthandCount": 1,
-      "fileCount": 1,
+      "totalCount": 2,
+      "shorthandCount": 2,
+      "fileCount": 2,
       "entities": [
         "player"
       ],
@@ -28115,6 +29163,14 @@
           "lines": [
             118
           ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            94
+          ]
         }
       ]
     },
@@ -28122,10 +29178,11 @@
       "name": "variable.tp_melee_spear_base_arm_rotation_x",
       "kind": "variable",
       "member": "tp_melee_spear_base_arm_rotation_x",
-      "totalCount": 12,
-      "shorthandCount": 12,
-      "fileCount": 7,
+      "totalCount": 14,
+      "shorthandCount": 14,
+      "fileCount": 9,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "piglin",
@@ -28157,6 +29214,14 @@
           ]
         },
         {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            24
+          ]
+        },
+        {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
           "count": 1,
@@ -28170,6 +29235,14 @@
           "count": 1,
           "lines": [
             87
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            46
           ]
         },
         {
@@ -28202,13 +29275,15 @@
       "name": "variable.tp_melee_spear_use_arm_rotation_x",
       "kind": "variable",
       "member": "tp_melee_spear_use_arm_rotation_x",
-      "totalCount": 18,
-      "shorthandCount": 18,
-      "fileCount": 6,
+      "totalCount": 24,
+      "shorthandCount": 24,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
@@ -28222,6 +29297,15 @@
             387,
             404,
             411
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            55,
+            56
           ]
         },
         {
@@ -28240,6 +29324,15 @@
           "lines": [
             54,
             55
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            71,
+            72
           ]
         },
         {
@@ -28275,13 +29368,15 @@
       "name": "variable.tp_melee_spear_use_arm_rotation_y",
       "kind": "variable",
       "member": "tp_melee_spear_use_arm_rotation_y",
-      "totalCount": 8,
-      "shorthandCount": 8,
-      "fileCount": 6,
+      "totalCount": 10,
+      "shorthandCount": 10,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
@@ -28298,6 +29393,14 @@
           ]
         },
         {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            57
+          ]
+        },
+        {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
           "count": 1,
@@ -28311,6 +29414,14 @@
           "count": 1,
           "lines": [
             56
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            73
           ]
         },
         {
@@ -28343,13 +29454,15 @@
       "name": "variable.tp_melee_spear_use_arm_rotation_z",
       "kind": "variable",
       "member": "tp_melee_spear_use_arm_rotation_z",
-      "totalCount": 8,
-      "shorthandCount": 8,
-      "fileCount": 6,
+      "totalCount": 10,
+      "shorthandCount": 10,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
@@ -28366,6 +29479,14 @@
           ]
         },
         {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            58
+          ]
+        },
+        {
           "path": "resource_pack/entity/husk.entity.json",
           "entity": "husk",
           "count": 1,
@@ -28379,6 +29500,14 @@
           "count": 1,
           "lines": [
             57
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            74
           ]
         },
         {
@@ -28411,10 +29540,11 @@
       "name": "variable.tp_melee_spear_use_attachable_rotation_z",
       "kind": "variable",
       "member": "tp_melee_spear_use_attachable_rotation_z",
-      "totalCount": 12,
-      "shorthandCount": 6,
-      "fileCount": 7,
+      "totalCount": 15,
+      "shorthandCount": 8,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "husk",
         "piglin",
         "player",
@@ -28430,6 +29560,15 @@
           "count": 1,
           "lines": [
             18
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            20,
+            60
           ]
         },
         {
@@ -28453,9 +29592,10 @@
         {
           "path": "resource_pack/entity/player.entity.json",
           "entity": "player",
-          "count": 1,
+          "count": 2,
           "lines": [
-            46
+            76,
+            103
           ]
         },
         {
@@ -28491,13 +29631,15 @@
       "name": "variable.tp_melee_spear_use_item_rotation_x",
       "kind": "variable",
       "member": "tp_melee_spear_use_item_rotation_x",
-      "totalCount": 7,
-      "shorthandCount": 7,
-      "fileCount": 6,
+      "totalCount": 9,
+      "shorthandCount": 9,
+      "fileCount": 8,
       "entities": [
+        "frostbite",
         "humanoid",
         "husk",
         "piglin",
+        "player",
         "zombie",
         "zombie_pigman",
         "zombie_villager_v2"
@@ -28510,6 +29652,14 @@
           "lines": [
             394,
             418
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 1,
+          "lines": [
+            59
           ]
         },
         {
@@ -28526,6 +29676,14 @@
           "count": 1,
           "lines": [
             58
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            75
           ]
         },
         {
@@ -28669,6 +29827,46 @@
       ]
     },
     {
+      "name": "variable.two_handed_map",
+      "kind": "variable",
+      "member": "two_handed_map",
+      "totalCount": 6,
+      "shorthandCount": 6,
+      "fileCount": 3,
+      "entities": [
+        "player"
+      ],
+      "files": [
+        {
+          "path": "resource_pack/animation_controllers/player.animation_controllers.json",
+          "entity": "player",
+          "count": 3,
+          "lines": [
+            105,
+            108,
+            111
+          ]
+        },
+        {
+          "path": "resource_pack/entity/player.entity.json",
+          "entity": "player",
+          "count": 1,
+          "lines": [
+            40
+          ]
+        },
+        {
+          "path": "resource_pack/render_controllers/player.render_controllers.json",
+          "entity": "player",
+          "count": 2,
+          "lines": [
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
       "name": "variable.u",
       "kind": "variable",
       "member": "u",
@@ -28723,11 +29921,12 @@
       "name": "variable.unscaled_riding_y_offset",
       "kind": "variable",
       "member": "unscaled_riding_y_offset",
-      "totalCount": 18,
-      "shorthandCount": 12,
-      "fileCount": 6,
+      "totalCount": 21,
+      "shorthandCount": 15,
+      "fileCount": 7,
       "entities": [
         "drowned",
+        "frostbite",
         "husk",
         "piglin",
         "zombie",
@@ -28742,6 +29941,15 @@
           "lines": [
             25,
             26
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 3,
+          "lines": [
+            32,
+            33
           ]
         },
         {
@@ -28928,11 +30136,12 @@
       "name": "variable.use_dedicated_baby_armor",
       "kind": "variable",
       "member": "use_dedicated_baby_armor",
-      "totalCount": 12,
-      "shorthandCount": 5,
-      "fileCount": 6,
+      "totalCount": 14,
+      "shorthandCount": 6,
+      "fileCount": 7,
       "entities": [
         "drowned",
+        "frostbite",
         "husk",
         "piglin",
         "zombie",
@@ -28947,6 +30156,15 @@
           "lines": [
             20,
             62
+          ]
+        },
+        {
+          "path": "resource_pack/entity/frostbite.entity.json",
+          "entity": "frostbite",
+          "count": 2,
+          "lines": [
+            21,
+            27
           ]
         },
         {
@@ -29024,7 +30242,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            310
+            285
           ]
         },
         {
@@ -29089,7 +30307,7 @@
           "entity": "player",
           "count": 1,
           "lines": [
-            310
+            285
           ]
         },
         {

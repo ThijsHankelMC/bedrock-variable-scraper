@@ -1,7 +1,38 @@
 {
-  "updatedAt": "2026-10-29T00:07:33.013Z",
-  "latest": "1.26.60.5",
+  "updatedAt": "2026-12-15T00:07:26.023Z",
+  "latest": "1.26.70.3",
   "versions": [
+    {
+      "version": "1.26.70.3",
+      "ref": "v1.26.70.3",
+      "generatedAt": "2026-12-15T00:07:26.017Z",
+      "identifierCount": 637,
+      "totalOccurrences": 6623,
+      "counts": {
+        "variable": 604,
+        "context": 5,
+        "temp": 28
+      },
+      "added": [
+        "temp.melee_spear_attack_duration_ratio",
+        "temp.melee_spear_attack_raise_end",
+        "temp.melee_spear_attack_raise_progress",
+        "temp.melee_spear_attack_raise_scale",
+        "temp.melee_spear_attack_recover_progress",
+        "temp.melee_spear_attack_recover_scale",
+        "temp.melee_spear_attack_recover_start",
+        "temp.melee_spear_attack_thrust_end",
+        "temp.melee_spear_attack_thrust_progress",
+        "temp.melee_spear_attack_thrust_scale",
+        "variable.mainhand_map_or_photo",
+        "variable.melee_spear_java_to_bedrock_scale",
+        "variable.offhand_map_or_photo",
+        "variable.two_handed_map"
+      ],
+      "removed": [
+        "variable.first_person_rotation_factor"
+      ]
+    },
     {
       "version": "1.26.60.5",
       "ref": "v1.26.60.5",
